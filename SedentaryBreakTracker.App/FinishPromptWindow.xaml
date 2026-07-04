@@ -1,0 +1,67 @@
+<Window x:Class="SedentaryBreakTracker.App.FinishPromptWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Move Snack"
+        Width="980"
+        Height="560"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize"
+        WindowStyle="None"
+        Topmost="True"
+        ShowInTaskbar="True"
+        Background="Transparent"
+        AllowsTransparency="True">
+    <Border x:Name="RootBorder"
+            CornerRadius="28"
+            BorderBrush="#FFD9B8FF"
+            BorderThickness="4"
+            SnapsToDevicePixels="True"
+            Background="#FFFDF9FD">
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="1.08*" />
+                <ColumnDefinition Width="0.92*" />
+            </Grid.ColumnDefinitions>
+
+            <Border x:Name="ImagePanel"
+                    CornerRadius="24,0,0,24"
+                    Margin="0" />
+
+            <Grid Grid.Column="1"
+                  Margin="32">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+
+                <StackPanel VerticalAlignment="Center">
+                    <TextBlock Text="Elíptica finalizada"
+                               FontSize="38"
+                               FontFamily="Segoe UI Semibold"
+                               TextWrapping="Wrap"
+                               Margin="0,0,0,18" />
+                    <TextBlock Text="Terminaste este bloque de movimiento. Confirma para cerrar el ciclo y seguir con la jornada."
+                               FontSize="20"
+                               TextWrapping="Wrap"
+                               Margin="0,0,0,14" />
+                    <TextBlock Text="La alarma seguirá sonando hasta que presiones Elíptica completada."
+                               FontSize="18"
+                               TextWrapping="Wrap"
+                               Foreground="{StaticResource TextSecondaryBrush}" />
+                </StackPanel>
+
+                <Button Grid.Row="1"
+                        Content="Elíptica completada"
+                        Width="300"
+                        Height="60"
+                        HorizontalAlignment="Right"
+                        FontSize="22"
+                        FontFamily="Segoe UI Semibold"
+                        Foreground="White"
+                        Background="#FF74C69D"
+                        BorderThickness="0"
+                        Click="ConfirmClicked" />
+            </Grid>
+        </Grid>
+    </Border>
+</Window>

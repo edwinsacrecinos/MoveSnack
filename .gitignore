@@ -1,0 +1,9 @@
+bin/
+obj/
+.vs/
+installer/output/
+*.user
+*.suo
+*.log
+Thumbs.db
+Desktop.ini
